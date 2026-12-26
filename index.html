@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>House walkthrough</title>
+    <script type="module" crossorigin src="./assets/index-DKeqZU6w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DvczpBpa.css">
+  </head>
+  <body>
+    <canvas id="view" aria-label="3D view of the house"></canvas>
+    <div id="loading">Loading the house…</div>
+    <button id="settings-button" type="button">Settings</button>
+    <div id="settings" hidden>
+      <label>Quality
+        <select id="quality"><option value="high">High</option><option value="low">Low</option></select>
+      </label>
+      <label>Look speed
+        <input id="look" type="range" min="0.3" max="2.5" step="0.1" />
+      </label>
+    </div>
+    <div id="stick" hidden><div id="knob"></div></div>
+    <div id="aim" hidden><i></i><span id="aim-text" role="status"></span></div>
+    <div id="hint"><span id="hint-text"></span><button id="start" type="button">Start walking</button></div>
+  </body>
+</html>
